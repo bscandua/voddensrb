@@ -14,7 +14,7 @@ https://demiroren-live.daioncdn.net/kanald/kanald_1080p.m3u8
 #EXTINF:-1 tvg-name="Kanal D 720p" tvg-id="9433a6db-a601-49e8-a298-ce13b553e44b" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/d7c5d3d5-2942-4715-872f-73be070dc201.png" group-title="🇹🇷 TR ULUSAL KANALLAR 🇹🇷",Kanal D 720p
 https://demiroren.daioncdn.net/kanald/kanald_720p.m3u8?&sid=7ggzuitxw146&app=da2109ea-5dfe-4107-89ab-23593336ed61&ce=3
 #EXTINF:-1 tvg-name="Star TV 1080p" tvg-id="89cfc09d-93c8-4882-9fe3-39adbccbe67f" tvg-logo="https://www.lyngsat.com/logo/tv/ss/star-tv-tr.svg" group-title="🇹🇷 TR ULUSAL KANALLAR 🇹🇷",Star TV 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/startv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/startv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Star TV 720p" tvg-id="89cfc09d-93c8-4882-9fe3-39adbccbe67f" tvg-logo="https://www.lyngsat.com/logo/tv/ss/star-tv-tr.svg" group-title="🇹🇷 TR ULUSAL KANALLAR 🇹🇷",Star TV 720p
 https://dogus-live.daioncdn.net/startv/startv.m3u8
 #EXTINF:-1 tvg-name="Now Tv 1080p" tvg-id="3639c98f-f795-40cb-a4b3-8feb4de05d33" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkIDS5_Xnm1snBf4SyRb4OpJ5HlOrMLFbb9g&s" group-title="🇹🇷 TR ULUSAL KANALLAR 🇹🇷",Now Tv 1080p
@@ -53,7 +53,7 @@ http://162.212.179.33/dvrfl05/gin-atvavrupa/playlist.m3u8
 https:\\ciner-live.daioncdn.net\showmax\showmax.m3u8
 #EXTINF:-1 tvg-name="ShowMax 720p" tvg-id="ShowMax 720p.tr" tvg-logo="https://www.showmax.com.tr/images/core/showmax_logo.png?v=18" group-title="🇹🇷 TR ULUSAL KANALLAR 🇹🇷",ShowMax 720p
 https://ciner-live.ercdn.net/showmax/showmax_720p.m3u8?e=1749253905&st=NDt4t7T3L1CMVBnTnXKdlw&tv=1
-#EXTINF:-1 tvg-name="360 TV 1080p" tvg-id="f90b270d-c791-4029-81d9-994c81721fe7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/360_tv.png" group-title="🇹🇷 TR ULUSAL KANALLAR 🇹🇷",360 TV 1080p
+#EXTINF:-1 tvg-name="360 TV 1080p" tvg-id="f90b270d-c791-4029-81d9-994c81721fe7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrrxVq3WjPwWYWLTk_LM4D3oSvPoaPci3sUA&s" group-title="🇹🇷 TR ULUSAL KANALLAR 🇹🇷",360 TV 1080p
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 #EXTINF:-1 tvg-name="TRT 4K" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/69/TRT_4K.svg" group-title="🇹🇷 TR ULUSAL KANALLAR 🇹🇷",TRT 4K
 http://noxcon.cfd:80/ozkan43/43ozkan/849290
@@ -84,9 +84,9 @@ https://raw.githubusercontent.com/tecotv2025/tecotv/refs/heads/main/playlist/Ulu
 #EXTINF:-1 tvg-name="GENÇ TV 720p" tvg-id="cf6df5dc-12cc-43d9-999f-9f800589beb0" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/bd1c765c-df9f-4d23-8af2-ef84796fbe64.png" group-title="🇹🇷 TR ULUSAL KANALLAR 🇹🇷",GENÇ TV 720p
 https://sc-kuzeykibrissmarttv.ercdn.net/kibrisgenctv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="TMB TV 1080p" tvg-id="0abeb25c-3197-40f6-b809-e4d03710613b" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/3d8f616d-a421-4fcd-a13a-1a29e3bbd88c.png" group-title="🇹🇷 TR ULUSAL KANALLAR 🇹🇷",TMB TV 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/tmb_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/tmb_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="TV 42 SD" tvg-id="ed62767c-6eff-47a9-b8d2-e4301b8e3e03" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/1a0988d9-5d11-4b35-8d5e-bae0ca492b38.png" group-title="🇹🇷 TR ULUSAL KANALLAR 🇹🇷",TV 42 SD
-https://ottcdn.kablowebtv.net/live_turksat_sub3/tv42_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/tv42_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="TGRT EU SD" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/13/TGRT_EU.png" group-title="🇹🇷 TR ULUSAL KANALLAR 🇹🇷",TGRT EU SD
 https://goldvod.org/tv/uyanik?id=69
 #EXTINF:-1 tvg-name="KUZEY KIBRIS TV 720p" tvg-id="" tvg-logo="https://i.hizliresim.com/241wxi9.png" group-title="🇹🇷💒🏠🏯 TR YEREL KANALLAR 🇹🇷💒🏠🏯",KUZEY KIBRIS TV 720p
@@ -220,23 +220,23 @@ https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Kanal 6 1080p" tvg-id="" tvg-logo="https://www.kanal6tv.com/wp-content/uploads/2021/07/cropped-CHANNEL6TV_LOGO-2-1.png" group-title="🇹🇷💒🏠🏯 TR YEREL KANALLAR 🇹🇷💒🏠🏯",Kanal 6 1080p
 https://cdn4.yayin.com.tr/channel6tv/index.m3u8
 #EXTINF:-1 tvg-name="beIN Sports Haber 1080p" tvg-id="0bc43404-ef57-4136-8c19-09388e202330" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/BeIN_Sports_Haber.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports Haber 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/beinsportshaber_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/beinsportshaber_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="beIN Sports Haber 1080p [YEDEK]" tvg-id="0bc43404-ef57-4136-8c19-09388e202330" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/BeIN_Sports_Haber.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports Haber 1080p [YEDEK]
 https://goldvod.org/tv/vavoo?id=2806079612d7dc0e47a926
-#EXTINF:-1 tvg-name="beIN Sports 1 1080p" tvg-id="" tvg-logo="https://i.hizliresim.com/bu0kr23.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 1 1080p
-https://goldvod.org/tv/vavoo?id=1453692314f52730c50395
-#EXTINF:-1 tvg-name="beIN Sports 1 1080p [Zirve]" tvg-id="" tvg-logo="https://i.hizliresim.com/bu0kr23.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 1 1080p [Zirve]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
-#EXTVLCOPT:http-referer=https://dengetv54.live/
-https://four.zirvestream5.cfd/yayinzirve.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 1 1080p [50 FPS]" tvg-id="" tvg-logo="https://i.hizliresim.com/bu0kr23.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 1 1080p [50 FPS]
+https://goldvod.org/tv/vavoo?id=2113462398d8dd57a8ea73
+#EXTINF:-1 tvg-name="beIN Sports 1 1080p [Zirve]" tvg-id="BeinSports1.tr" tvg-logo="https://i.hizliresim.com/bu0kr23.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 1 1080p [Zirve]
+#EXTVLCOPT:http-referrer=https://trgoals1368.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://five.4928d54d950ee70q25.lat/yayinzirve.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 1 1080p [Tr Goals]" tvg-id="BeinSports1.tr" tvg-logo="https://i.hizliresim.com/bu0kr23.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 1 1080p [Tr Goals]
+#EXTVLCOPT:http-referrer=https://trgoals1368.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://five.4928d54d950ee70q25.lat/yayin1.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 1 1080p [Inat]" tvg-id="" tvg-logo="https://i.hizliresim.com/bu0kr23.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 1 1080p [Inat]
 #EXTVLCOPT:http-referrer=https://dengetv54.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://four.zirvestream5.cfd/yayininat.m3u8
-#EXTINF:-1 tvg-name="beIN Sports 1 1080p [Tr Goals]" tvg-id="" tvg-logo="https://i.hizliresim.com/bu0kr23.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 1 1080p [Tr Goals]
-#EXTVLCOPT:http-referrer=https://dengetv54.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://four.zirvestream5.cfd/yayin1.m3u8
+https://six.zirvestream6.cfd/yayininat.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 1 1080p [Xyz Sports]" tvg-id="" tvg-logo="https://i.hizliresim.com/bu0kr23.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 1 1080p [Xyz Sports]
 #EXTVLCOPT:http-referrer=https://www.xyzsports249.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -245,8 +245,8 @@ https://one.1e05414f6c60ad91.click/live/bein-sports-1/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
 #EXTVLCOPT:http-referer=https://www.selcuksportshd1846.xyz/
 https://one.3ffcd2ea10adef4f.click/live/selcukbeinsports1/playlist.m3u8
-#EXTINF:-1 tvg-name="beIN Sports 1 1080p [50 FPS]" tvg-id="" tvg-logo="https://i.hizliresim.com/bu0kr23.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 1 1080p [50 FPS]
-https://goldvod.org/tv/vavoo?id=2113462398d8dd57a8ea73
+#EXTINF:-1 tvg-name="beIN Sports 1 1080p" tvg-id="" tvg-logo="https://i.hizliresim.com/bu0kr23.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 1 1080p
+https://goldvod.org/tv/vavoo?id=1453692314f52730c50395
 #EXTINF:-1 tvg-name="beIN Sports 1 1080p [YEDEK]" tvg-id="" tvg-logo="https://i.hizliresim.com/bu0kr23.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 1 1080p [YEDEK]
 http://goldenpro.xyz:80/51GYZ3Q/G0N5T14/39559
 #EXTINF:-1 tvg-name="beIN Sports 1 1080p [YEDEK 2]" tvg-id="" tvg-logo="https://i.hizliresim.com/bu0kr23.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 1 1080p [YEDEK 2]
@@ -260,69 +260,69 @@ https://goldvod.org/tv/strm?id=5062
 #EXTVLCOPT:http-user-agent=googleusercontent
 http://104.238.31.254:8080/UfKuyucu45/4TsjMs2ksrvT/194333
 #EXTINF:-1 tvg-name="beIN Sports 2 1080p" tvg-id="" tvg-logo="https://i.hizliresim.com/tfu23k4.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 2 1080p
-https://goldvod.org/tv/vavoo?id=144724150649fb3ed7eec1
+https://goldvod.org/tv/vavoo?id=28515391437e928cafd5dd
 #EXTINF:-1 tvg-name="beIN Sports 2 1080p [YEDEK 2]" tvg-id="" tvg-logo="https://i.hizliresim.com/tfu23k4.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 2 1080p [YEDEK 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
 #EXTVLCOPT:http-referer=https://trgoals1353.xyz//
-https://r0.4928d54d950ee70q17.lat/yayinb2.m3u8
+https://goldvod.org/tv/vavoo?id=250946619196f7d48e5d74
 #EXTINF:-1 tvg-name="beIN Sports 2 1080p [YEDEK 3]" tvg-id="" tvg-logo="https://i.hizliresim.com/tfu23k4.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 2 1080p [YEDEK 3]
-https://goldvod.org/tv/strm?id=5063
+https://goldvod.org/tv/vavoo?id=1447241506bdccfad8b85c
 #EXTINF:-1 tvg-name="beIN Sports 3 1080p" tvg-id="" tvg-logo="https://i.hizliresim.com/m1uae2f.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 3 1080p
-https://goldvod.org/tv/vavoo?id=283451494386b77a7c47f0
+https://goldvod.org/tv/vavoo?id=17005958018c5d23b49ef0
 #EXTINF:-1 tvg-name="beIN Sports 3 1080p [YEDEK]" tvg-id="" tvg-logo="https://i.hizliresim.com/m1uae2f.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 3 1080p [YEDEK]
-https://live-cdn-65984.varplaycdn.cfd/603/index.m3u8
+https://goldvod.org/tv/vavoo?id=3410167560f6960a0d6de9
 #EXTINF:-1 tvg-name="beIN Sports 3 1080p [YEDEK 2]" tvg-id="" tvg-logo="https://i.hizliresim.com/m1uae2f.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 3 1080p [YEDEK 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
 #EXTVLCOPT:http-referer=https://trgoals1353.xyz//
-https://r0.4928d54d950ee70q17.lat/yayinb3.m3u8
+https://goldvod.org/tv/vavoo?id=179745960216563080394f
 #EXTINF:-1 tvg-name="beIN Sports 3 1080p [YEDEK 3]" tvg-id="" tvg-logo="https://i.hizliresim.com/m1uae2f.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 3 1080p [YEDEK 3]
 https://goldvod.org/tv/strm?id=5064
 #EXTINF:-1 tvg-name="beIN Sports 4 1080p" tvg-id="" tvg-logo="https://i.hizliresim.com/m35ky1m.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 4 1080p
-https://goldvod.org/tv/vavoo?id=293826835381972adead05
+https://goldvod.org/tv/vavoo?id=3640906370384c4c528e99
 #EXTINF:-1 tvg-name="beIN Sports 4 1080p [YEDEK]" tvg-id="" tvg-logo="https://i.hizliresim.com/m35ky1m.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 4 1080p [YEDEK]
-https://live-cdn-65984.varplaycdn.cfd/604/index.m3u8
+https://goldvod.org/tv/vavoo?id=450076655d706ff73e384
 #EXTINF:-1 tvg-name="beIN Sports 4 1080p [YEDEK 2]" tvg-id="" tvg-logo="https://i.hizliresim.com/m35ky1m.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 4 1080p [YEDEK 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
 #EXTVLCOPT:http-referer=https://trgoals1353.xyz//
-https://r0.4928d54d950ee70q17.lat/yayinb4.m3u8
+https://goldvod.org/tv/vavoo?id=1872232768c7c65ceb9862
 #EXTINF:-1 tvg-name="beIN Sports 4 1080p [YEDEK 3]" tvg-id="" tvg-logo="https://i.hizliresim.com/m35ky1m.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 4 1080p [YEDEK 3]
-https://goldvod.org/tv/strm?id=5065
+https://goldvod.org/tv/vavoo?id=2938268353a63a37b4528e
 #EXTINF:-1 tvg-name="beIN Sports 5 1080p" tvg-id="" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch645_425_305" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 5 1080p
-https://live-cdn-65984.varplaycdn.cfd/605/index.m3u8
+https://goldvod.org/tv/vavoo?id=3831757618ff599ed6d68c
 #EXTINF:-1 tvg-name="beIN Sports 5 1080p [YEDEK]" tvg-id="" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch645_425_305" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 5 1080p [YEDEK]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
 #EXTVLCOPT:http-referer=https://trgoals1353.xyz//
-https://r0.4928d54d950ee70q17.lat/yayinb5.m3u8
+https://goldvod.org/tv/vavoo?id=12304481920a92c9204dcd
 #EXTINF:-1 tvg-name="beIN Sports 5 1080p [YEDEK 2]" tvg-id="" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch645_425_305" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 5 1080p [YEDEK 2]
 https://goldvod.org/tv/vavoo?id=400031560107e5581e3624
 #EXTINF:-1 tvg-name="beIN Sports 5 1080p [YEDEK 3]" tvg-id="" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch645_425_305" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports 5 1080p [YEDEK 3]
-https://goldvod.org/tv/strm?id=5066
+https://goldvod.org/tv/vavoo?id=400031560175e3479a3f11
 #EXTINF:-1 tvg-name="beIN Sports Max 1 1080p" tvg-id="" tvg-logo="https://r.resimlink.com/CvdMRXjTi.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports Max 1 1080p
-https://tv1.arectv30.sbs/live/bm1.m3u8
+https://goldvod.org/tv/vavoo?id=1221587067c43d5b265b10
 #EXTINF:-1 tvg-name="beIN Sports Max 1 1080p [YEDEK]" tvg-id="" tvg-logo="https://r.resimlink.com/CvdMRXjTi.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports Max 1 1080p [YEDEK]
-https://live-cdn-65984.varplaycdn.cfd/801/index.m3u8
+https://goldvod.org/tv/vavoo?id=283243053554cc6eb0a10a
 #EXTINF:-1 tvg-name="beIN Sports Max 1 1080p [YEDEK 2]" tvg-id="" tvg-logo="https://r.resimlink.com/CvdMRXjTi.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports Max 1 1080p [YEDEK 2]
-https://goldvod.org/tv/strm?id=5067
+https://goldvod.org/tv/vavoo?id=4071474743dbe8a60b9395
 #EXTINF:-1 tvg-name="beIN Sports Max 2 1080p" tvg-id="" tvg-logo="https://r.resimlink.com/h5LrmICka3SH.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports Max 2 1080p
-https://tv1.arectv30.sbs/live/bm2.m3u8
+https://goldvod.org/tv/vavoo?id=25896823596a84e43dd09
 #EXTINF:-1 tvg-name="beIN Sports Max 2 1080p [YEDEK]" tvg-id="" tvg-logo="https://r.resimlink.com/h5LrmICka3SH.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports Max 2 1080p [YEDEK]
-https://live-cdn-65984.varplaycdn.cfd/802/index.m3u8
+https://goldvod.org/tv/vavoo?id=4017295127660d677c32f9
 #EXTINF:-1 tvg-name="beIN Sports Max 2 1080p [YEDEK 2]" tvg-id="" tvg-logo="https://r.resimlink.com/h5LrmICka3SH.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",beIN Sports Max 2 1080p [YEDEK 2]
-https://goldvod.org/tv/strm?id=5068
+https://goldvod.org/tv/vavoo?id=3407936242f95c33ae8820
 #EXTINF:-1 tvg-name="EXXEN SPOR 1 1080p [Maç Saati]" tvg-id="29" tvg-logo="https://i.hizliresim.com/8i7wqjt.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",EXXEN SPOR 1 1080p [Maç Saati]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
 #EXTVLCOPT:http-referer=https://1031kralbettv.com/
 https://three.zirvestream4.cfd/yayinex1.m3u8
 #EXTINF:-1 tvg-name="TİVİBU SPOR 1080p" tvg-id="" tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20221230862759.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",TİVİBU SPOR 1080p
-https://live-cdn-65984.varplaycdn.cfd/701/index.m3u8
+https://goldvod.org/tv/vavoo?id=1159899920595e9c441350
 #EXTINF:-1 tvg-name="TİVİBU SPOR 1 1080p" tvg-id="" tvg-logo="https://itv224234.tmp.tivibu.com.tr:6430/images/poster/20230125889178.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",TİVİBU SPOR 1 1080p
-https://live-cdn-65984.varplaycdn.cfd/700/index.m3u8
+https://goldvod.org/tv/vavoo?id=36545180071dd8a862ae2e
 #EXTINF:-1 tvg-name="TİVİBU SPOR 2 1080p" tvg-id="" tvg-logo="https://itv224226.tmp.tivibu.com.tr:6430/images/poster/20230125889043.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",TİVİBU SPOR 2 1080p
-https://tv1.arectv30.sbs/live/t2.m3u8
+https://goldvod.org/tv/vavoo?id=37466838109fc1c67c228d
 #EXTINF:-1 tvg-name="TİVİBU SPOR 3 1080p" tvg-id="" tvg-logo="https://itv224226.tmp.tivibu.com.tr:6430/images/poster/20230125889044.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",TİVİBU SPOR 3 1080p
-https://live-cdn-65984.varplaycdn.cfd/703/index.m3u8
+https://goldvod.org/tv/vavoo?id=37949240505288959ad99c
 #EXTINF:-1 tvg-name="TİVİBU SPOR 4 1080p" tvg-id="" tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20230125888743.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",TİVİBU SPOR 4 1080p
-https://live-cdn-65984.varplaycdn.cfd/704/index.m3u8
+https://goldvod.org/tv/vavoo?id=1343303170fbfea75b9f15
 #EXTINF:-1 tvg-name="Tabii Spor 1080p" tvg-id="Tabii Spor.tr" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKr46U5DNU2Ktf0qEK56ikbNPMJ46GGDqywQblK25WB0FHw7dzgbirMLM&s=10" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",Tabii Spor 1080p
 https://beert7sqimrk0bfdupfgn6qew.medya.trt.com.tr/master_1080p.m3u8
 #EXTINF:-1 tvg-name="Tabii Spor 1 1080p" tvg-id="Tabii Spor 1.tr" tvg-logo="https://cms-tabii-public-image.tabii.com/int/w300/43005.jpeg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",Tabii Spor 1 1080p
@@ -340,7 +340,7 @@ https://vbtob9hyq58eiophct5qctxr2.medya.trt.com.tr/master_1080p.m3u8
 #EXTINF:-1 tvg-name="Tabii Spor 7 1080p" tvg-id="Tabii Spor 7.tr" tvg-logo="https://cms-tabii-public-image.tabii.com/int/w300/51612_0-0-1919-1080.jpeg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",Tabii Spor 7 1080p
 https://rxne77juptdeyke3tytvgqwyh.medya.trt.com.tr/master_1080p.m3u8
 #EXTINF:-1 tvg-name="Ekol Sports 1080p" tvg-id="d6903c20-6ede-4404-975f-7c7f22f720d4" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/ea47608c-b798-49e4-b1d6-d405bfaf55e2.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",Ekol Sports 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/yargitv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/yargitv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="TRT Spor 1080p" tvg-id="089198b5-8ac1-48f5-8f97-084251d4947e" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/w750/h750/q100/13687983.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",TRT Spor 1080p
 https://tv-trtspor1.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-name="TRT Spor 720p" tvg-id="089198b5-8ac1-48f5-8f97-084251d4947e" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/w750/h750/q100/13687983.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",TRT Spor 720p
@@ -360,7 +360,7 @@ https://trn03.tulix.tv/gt-aspor/index.m3u8
 #EXTINF:-1 tvg-name="HT SPOR 1080p" tvg-id="e3f54343-22f2-45cf-81c1-eaf689c7d9fc" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Ht-spor-buyuk.webp/275px-Ht-spor-buyuk.webp.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",HT SPOR 1080p
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web&dfp_paln=AQzzBGQEBm1BO0E2iVe9tLfcsqJ3gAOMJ63P8Ch&ppid=675956db19f9bb686edda21d15d911e8
 #EXTINF:-1 tvg-name="NBA TV 1080p" tvg-id="4d87aaca-5a63-4be5-b18a-a9c7358a5c89" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/1af109dc-4dc7-4185-981b-ccc6f8d45e83.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",NBA TV 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/nbatv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/nbatv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="TJK TV 1080p" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Tjk_tv_logo.png/250px-Tjk_tv_logo.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",TJK TV 1080p
 https://tjktv-live.tjk.org/tjktv/tjktv_1080p.m3u8
 #EXTINF:-1 tvg-name="TJK 2 TV YURTDIŞI 1080p" tvg-id="" tvg-logo="https://i.hizliresim.com/5nv9psz.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",TJK 2 TV YURTDIŞI 1080p
@@ -370,9 +370,9 @@ http://78.128.125.60:9981/play/a01k/index.m3u8
 #EXTINF:-1 tvg-name="Briç ve Satranç TV" tvg-id="" tvg-logo="https://i.imgur.com/TXDV1ty.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",Briç ve Satranç TV
 http://139.162.182.79/live/test/index.m3u8
 #EXTINF:-1 tvg-name="S Sport 1 1080p" tvg-id="807cfc1d-2420-4ae4-a1b8-14fb9d331def" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/f0f167c1-f2b1-41d0-9713-75c315820713.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",S Sport 1 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/ssport_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/ssport_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="S Sport 2 1080p" tvg-id="f29b07a0-ed66-4324-bb69-c359435f3fa1" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/80f415bc-60e4-4dd9-8dc6-6e51d88f6abb.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",S Sport 2 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/ssport2_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/ssport2_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="S Sport Plus" tvg-id="160" tvg-logo="https://m.prectv50.sbs/uploads/cache/channel_thumb/uploads/jpg/226d5b2f3ab5c01698dff96b24b14629.jpg" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",S Sport Plus
 #EXTVLCOPT:http-referrer=https://twitter.com/
 #EXTVLCOPT:http-user-agent=googleusercontent
@@ -389,12 +389,12 @@ https://goldvod.org/tv/vavoo?id=2559756791dcf166140367
 https://r0.4928d54d950ee70q17.lat/yayinex2.m3u8
 #EXTINF:-1 tvg-name="S-SPORT PLUS 1080p" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/S_Sport_Plus_Logo.png/250px-S_Sport_Plus_Logo.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",S-SPORT PLUS 1080p
 https://goldvod.org/tv/vavoo?id=40360462190582d8e63fd1
-#EXTINF:-1 tvg-name="SPOR SMART 1080p" tvg-id="SPOR SMART 1080p.tr" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/sporsmart.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",SPOR SMART 1080p
-https://live-cdn-65984.varplaycdn.cfd/609/index.m3u8
+#EXTINF:-1 tvg-name="SPOR SMART 1080p" tvg-id="" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/sporsmart.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",SPOR SMART 1080p
+https://goldvod.org/tv/vavoo?id=3159604752e1cba547bb
 #EXTINF:-1 tvg-name="SPOR SMART 2 1080p" tvg-id="SPOR SMART 2 1080p.tr" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/SPORSMART2-gri.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",SPOR SMART 2 1080p
-https://live-cdn-65984.varplaycdn.cfd/610/index.m3u8
+https://goldvod.org/tv/vavoo?id=2726496671ea6fd3c6dc54
 #EXTINF:-1 tvg-name="EUROSPORT 1 1080p" tvg-id="c9d84c8b-5742-48af-bbf1-ac7d176b3c7a" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/a4cbdd15-1509-408f-a108-65b8f88f2066.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",EUROSPORT 1 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/eurosport1hd_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/eurosport1hd_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="TRT HABER 1080p" tvg-id="b42386d3-7064-493e-8657-181947c1a520" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/TRT_Haber_logosu_%282013-2020%29.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",TRT HABER 1080p
 https://ensonhaber-live.ercdn.net/trthaber/trthaber.m3u8
 #EXTINF:-1 tvg-name="TRT Haber 720p" tvg-id="b42386d3-7064-493e-8657-181947c1a520" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/TRT_Haber_logosu_%282013-2020%29.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",TRT Haber 720p
@@ -432,87 +432,89 @@ https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 #EXTINF:-1 tvg-name="Lider Haber 1080p" tvg-id="4d2af840-c996-43d6-a59a-2c71c1971c00" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPetOFCn_nsYX6EVJwnZujeJFxlUHLm-Htgw&s" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",Lider Haber 1080p
 http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8
 #EXTINF:-1 tvg-name="KRT TV 1080P" tvg-id="68685a2d-089b-4b0b-a4e9-99b4910fa1b8" tvg-logo="https://i.krttv.com.tr/storage/files/images/2024/04/17/logo-at-2x-3j7l.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",KRT TV 1080P
-https://ottcdn.kablowebtv.net/live_turksat_sub3/krttv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/krttv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="ÜLKE TV 1080p" tvg-id="0b38d5bd-5cc5-4595-8e2d-bc7a8119bb57" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/%C3%9Clke_TV_logo.svg/2560px-%C3%9Clke_TV_logo.svg.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",ÜLKE TV 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/ulketv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/ulketv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="ÜLKE TV 720p" tvg-id="0b38d5bd-5cc5-4595-8e2d-bc7a8119bb57" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/%C3%9Clke_TV_logo.svg/2560px-%C3%9Clke_TV_logo.svg.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",ÜLKE TV 720p
 https://livetv.radyotvonline.net/kanal7live/ulketv/chunklist.m3u8
 #EXTINF:-1 tvg-name="Halk TV 1080p" tvg-id="3c0c47cd-0169-4d1b-b362-817c2a304037" tvg-logo="https://i.imgur.com/xM0HA30.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",Halk TV 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/halktv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/halktv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="HABER GLOBAL 1080p" tvg-id="247a84cd-cdad-4557-ade7-297f3e9ff1af" tvg-logo="https://www.lyngsat.com/logo/tv/hh/haber-global-tr.svg" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",HABER GLOBAL 1080p
 http://176.65.146.123:6003/play/a00z/index.m3u8
 #EXTINF:-1 tvg-name="HABER GLOBAL 720p" tvg-id="247a84cd-cdad-4557-ade7-297f3e9ff1af" tvg-logo="https://www.lyngsat.com/logo/tv/hh/haber-global-tr.svg" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",HABER GLOBAL 720p
 https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8
-#EXTINF:-1 tvg-name="A Haber 1080p" tvg-id="34cf00c5-6bcd-4fab-807d-fb0c38861dd1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",A Haber 1080p
-http://176.65.146.123:6001/play/a01u/index.m3u8
-#EXTINF:-1 tvg-name="A Haber 720p" tvg-id="34cf00c5-6bcd-4fab-807d-fb0c38861dd1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",A Haber 720p
-https://b.fulltvizle.com/ahaber/playlist.m3u8
-#EXTINF:-1 tvg-name="FLASH HABER 1080p" tvg-id="cae76782-7346-4389-b221-6bd3b7f6eef6" tvg-logo="https://www.lyngsat.com/logo/tv/ff/flash-haber-tv-tr.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",FLASH HABER 1080p
-https://flashhaber-live.ercdn.net/flashhaber/flashhaber.m3u8
-#EXTINF:-1 tvg-name="TV 5 1080p" tvg-id="f484aa36-7c94-4635-90bb-7760469bd793" tvg-logo="https://tv5comtr.teimg.com/tv5-com-tr/uploads/2023/02/logo-sabit.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",TV 5 1080p
-https://ip252.ozelip.com:1936/protv5/protv5/chunklist_w1101379947.m3u8
-#EXTINF:-1 tvg-name="Mavi Karadeniz TV 720p" tvg-id="" tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/logo_103.png?v=15" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",Mavi Karadeniz TV 720p
-https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/chunks.m3u8
-#EXTINF:-1 tvg-name="24 TV 1080p" tvg-id="87c058b3-3055-4ebb-8be9-a4556d215543" tvg-logo="https://www.yirmidort.tv/assets/header/logoWhite.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",24 TV 1080p
-https://turkmedya-live.ercdn.net/tv24/tv24_1080p.m3u8
-#EXTINF:-1 tvg-name="TVNET 1080p" tvg-id="4a979b9c-58c7-444f-95b9-053b39a9f467" tvg-logo="https://www.tvnet.com.tr/dist/img/logo.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",TVNET 1080p
-https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
-#EXTINF:-1 tvg-name="BALKAN TÜRK TV 720p" tvg-id="" tvg-logo="https://www.balkanlartv.com/wp-content/uploads/2024/09/balkanturk.jpg" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",BALKAN TÜRK TV 720p
-https://live.euromediacenter.com/balkanturktv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="CAN TV 720p" tvg-id="" tvg-logo="https://cantv.tv/wp-content/uploads/2024/04/CANTV-logo-1.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",CAN TV 720p
-http://canbroadcast.com:7000/canlican/tv.m3u8
-#EXTINF:-1 tvg-name="CNBC-e 1080p" tvg-id="e1040488-b963-4692-b550-444be934f35f" tvg-logo="https://s.cnbce.com/dist/images/logo.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",CNBC-e 1080p
-https://uzunmuhalefet.serv00.net/canlitv2.php?id=13406&.m3u8
-#EXTINF:-1 tvg-name="EKOL TV 1080p" tvg-id="c683858c-23d5-4a43-b768-e43a4d4e7df0" tvg-logo="https://i.ibb.co/Ln92Dj2/Ekoltv.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",EKOL TV 1080p
-https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
+#EXTINF:-1 tvg-name="TH TÜRK HABER TV 1080p" tvg-id="52d40e7f-37fa-49c8-b551-1fc03e3b8cc9" tvg-logo="https://i.imgur.com/2AcRKdL.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",TH TÜRK HABER TV 1080p
+https://ottcdn.kablowebtv.net/live_turksat_sub3/thturkhaber_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+#EXTINF:-1 tvg-name="TH TÜRK HABER TV 720p" tvg-id="52d40e7f-37fa-49c8-b551-1fc03e3b8cc9" tvg-logo="https://i.imgur.com/2AcRKdL.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",TH TÜRK HABER TV 720p
+https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="TGRT Haber 1080p" tvg-id="4a9a6cdb-cb3c-44d9-8bdd-2c21c51bdd47" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/a5773592-d40c-4d84-a64a-21c422cc7eb3.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",TGRT Haber 1080p
 https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8
 #EXTINF:-1 tvg-name="TGRT Haber 720p" tvg-id="4a9a6cdb-cb3c-44d9-8bdd-2c21c51bdd47" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/a5773592-d40c-4d84-a64a-21c422cc7eb3.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",TGRT Haber 720p
 https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 tvg-name="A Haber 1080p" tvg-id="34cf00c5-6bcd-4fab-807d-fb0c38861dd1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",A Haber 1080p
+http://176.65.146.123:6001/play/a01u/index.m3u8
+#EXTINF:-1 tvg-name="A Haber 720p" tvg-id="34cf00c5-6bcd-4fab-807d-fb0c38861dd1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",A Haber 720p
+https://b.fulltvizle.com/ahaber/playlist.m3u8
+#EXTINF:-1 tvg-name="EKOL TV 1080p" tvg-id="c683858c-23d5-4a43-b768-e43a4d4e7df0" tvg-logo="https://i.ibb.co/Ln92Dj2/Ekoltv.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",EKOL TV 1080p
+https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
+#EXTINF:-1 tvg-name="TVNET 1080p" tvg-id="4a979b9c-58c7-444f-95b9-053b39a9f467" tvg-logo="https://www.tvnet.com.tr/dist/img/logo.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",TVNET 1080p
+https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
+#EXTINF:-1 tvg-name="24 TV 1080p" tvg-id="87c058b3-3055-4ebb-8be9-a4556d215543" tvg-logo="https://www.yirmidort.tv/assets/header/logoWhite.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",24 TV 1080p
+https://turkmedya-live.ercdn.net/tv24/tv24_1080p.m3u8
+#EXTINF:-1 tvg-name="FLASH HABER 1080p" tvg-id="cae76782-7346-4389-b221-6bd3b7f6eef6" tvg-logo="https://www.lyngsat.com/logo/tv/ff/flash-haber-tv-tr.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",FLASH HABER 1080p
+https://flashhaber-live.ercdn.net/flashhaber/flashhaber.m3u8
+#EXTINF:-1 tvg-name="CNBC-e 1080p" tvg-id="e1040488-b963-4692-b550-444be934f35f" tvg-logo="https://s.cnbce.com/dist/images/logo.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",CNBC-e 1080p
+https://uzunmuhalefet.serv00.net/canlitv2.php?id=13406&.m3u8
+#EXTINF:-1 tvg-name="TV 5 1080p" tvg-id="f484aa36-7c94-4635-90bb-7760469bd793" tvg-logo="https://tv5comtr.teimg.com/tv5-com-tr/uploads/2023/02/logo-sabit.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",TV 5 1080p
+https://ip252.ozelip.com:1936/protv5/protv5/chunklist_w1101379947.m3u8
 #EXTINF:-1 tvg-name="a Para 1080p" tvg-id="b1ff0921-4696-4ff4-ba2a-a85d5427f3ad" tvg-logo="https://i.tmgrup.com.tr/apara/site/v1/i/logo-apara-new.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",a Para 1080p
 http://185.234.111.229:8000/play/a01l
-#EXTINF:-1 tvg-name="Meltem TV 1080p" tvg-id="MeltemTV.tr" tvg-logo="https://meltemtv.com.tr/uploads/logo.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",Meltem TV 1080p
-https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
-#EXTINF:-1 tvg-name="TH TÜRK HABER TV 720p" tvg-id="TurkHaberTV.tr" tvg-logo="https://i.imgur.com/2AcRKdL.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",TH TÜRK HABER TV 720p
-https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Akit TV 1080p" tvg-id="c2713840-e446-43ab-85eb-0215aa564d41" tvg-logo="https://i.imgur.com/oGto929.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",Akit TV 1080p
 http://185.234.111.229:8000/play/a05m
+#EXTINF:-1 tvg-name="Meltem TV 1080p" tvg-id="MeltemTV.tr" tvg-logo="https://meltemtv.com.tr/uploads/logo.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",Meltem TV 1080p
+https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
+#EXTINF:-1 tvg-name="Finans Türk TV 720p" tvg-id="" tvg-logo="https://i.ibb.co/wBwmB1T/iY0osc7.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",Finans Türk TV 720p
+https://yayin30.haber100.com/live/finansturk/playlist.m3u8
+#EXTINF:-1 tvg-name="BALKAN TÜRK TV 720p" tvg-id="" tvg-logo="https://www.balkanlartv.com/wp-content/uploads/2024/09/balkanturk.jpg" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",BALKAN TÜRK TV 720p
+https://live.euromediacenter.com/balkanturktv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Mavi Karadeniz TV 720p" tvg-id="" tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/logo_103.png?v=15" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",Mavi Karadeniz TV 720p
+https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/chunks.m3u8
 #EXTINF:-1 tvg-name="BRT 1 1080p" tvg-id="1a5c4077-fc8e-4733-879e-1e820955ca5d" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/1f260af7-37dd-4368-8c9a-2d4c28fa5fd1.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",BRT 1 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/brt1_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/brt1_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="BRT 1 720p" tvg-id="1a5c4077-fc8e-4733-879e-1e820955ca5d" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/1f260af7-37dd-4368-8c9a-2d4c28fa5fd1.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",BRT 1 720p
 https://sc-kuzeykibrissmarttv.ercdn.net/brt1hd/bant1/chunklist_w55616168.m3u8
 #EXTINF:-1 tvg-name="BRT 2 720p" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2c/BRT_2_%282014-g%C3%BCn%C3%BCm%C3%BCz%29.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",BRT 2 720p
 https://sc-kuzeykibrissmarttv.ercdn.net/brt2hd/bant1/chunklist_w345170515.m3u8
 #EXTINF:-1 tvg-name="BRT 3" tvg-id="" tvg-logo="https://i.imgur.com/uczNZ3E.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",BRT 3
 http://185.234.111.229:8000/play/a07e
+#EXTINF:-1 tvg-name="CAN TV 720p" tvg-id="" tvg-logo="https://cantv.tv/wp-content/uploads/2024/04/CANTV-logo-1.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",CAN TV 720p
+http://canbroadcast.com:7000/canlican/tv.m3u8
 #EXTINF:-1 tvg-name="AS TV 720p" tvg-id="df867b57-0607-42d7-8e55-f4f89b59eda6" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/bb23721e-664b-48c6-a9f4-5e55f890f026.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",AS TV 720p
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
-#EXTINF:-1 tvg-name="Finans Türk TV 720p" tvg-id="" tvg-logo="https://i.ibb.co/wBwmB1T/iY0osc7.png" group-title="🇹🇷📰📺 TR HABER KANALLARI 🇹🇷📰📺",Finans Türk TV 720p
-https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 #EXTINF:-1 tvg-name="Sinema Tv 1080p" tvg-id="5d0ed324-9ad2-47b2-8dfe-ab7d54442399" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/22c5fe05-d70b-4c68-98fb-03bae4870e81.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Sinema Tv 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/sinematv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xMi8yMDI1IDU6MTA6NDAgUE0maGFzaF92YWx1ZT0rRWJsTzd3SEt2ekQ4ck93KzlqS2d3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC42
+https://ottcdn.kablowebtv.net/live_turksat_sub3/sinematv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Sinema Aile 1080p" tvg-id="94d87a64-efe2-45b2-a5fb-a286268da9d8" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/c8283b71-81f8-4fc6-8e48-6bb8f7f49ad7.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Sinema Aile 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub/sinemaaile_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xMi8yMDI1IDU6MTA6NDAgUE0maGFzaF92YWx1ZT0rRWJsTzd3SEt2ekQ4ck93KzlqS2d3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC42
+https://ottcdn.kablowebtv.net/live_turksat_sub/sinemaaile_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Sinema Aile 2 1080p" tvg-id="" tvg-logo="https://aile2.sinematv.com.tr/content/logo/SINEMATV-AILE-2-GRI.png?v=1.0.0.68" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Sinema Aile 2 1080p
 https://live-cdn-65984.varplaycdn.cfd/sinemaaile2/index.m3u8
 #EXTINF:-1 tvg-name="Sinema Aksiyon 1080p" tvg-id="7e1bb5d4-415e-4812-bfcf-c992fcdde355" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/bd434731-0e47-4a37-997e-49f71340fcc6.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Sinema Aksiyon 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/sinemaaksiyon_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xMi8yMDI1IDU6MTA6NDAgUE0maGFzaF92YWx1ZT0rRWJsTzd3SEt2ekQ4ck93KzlqS2d3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC42
+https://ottcdn.kablowebtv.net/live_turksat_sub3/sinemaaksiyon_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Sinema Aksiyon 2 1080p" tvg-id="" tvg-logo="https://www.turksatkablo.com.tr/inc/Kanaldosya-getir.aspx?ID=579" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Sinema Aksiyon 2 1080p
 https://goldvod.org/tv/vavoo?id=34407115801c767459d612
 #EXTINF:-1 tvg-name="Sinema Yerli 1080p" tvg-id="9dc59d86-f1d8-4cc6-ad2c-d7a079d63e2f" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/ae3d90a0-37ee-4e48-a6bc-1375e5f1329a.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Sinema Yerli 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/sinemayerli_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xMi8yMDI1IDU6MTA6NDAgUE0maGFzaF92YWx1ZT0rRWJsTzd3SEt2ekQ4ck93KzlqS2d3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC42
+https://ottcdn.kablowebtv.net/live_turksat_sub3/sinemayerli_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Sinema 1001 1080p" tvg-id="4f7afa48-aca3-4ac7-992f-865ecdbbbdb0" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/8d9fbebd-cade-492d-9cb4-6522cb558794.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Sinema 1001 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/sinema1001_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xMi8yMDI1IDU6MTA6NDAgUE0maGFzaF92YWx1ZT0rRWJsTzd3SEt2ekQ4ck93KzlqS2d3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC42
+https://ottcdn.kablowebtv.net/live_turksat_sub3/sinema1001_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Sinema 1002 1080p" tvg-id="" tvg-logo="https://www.tvyayinakisi.com/wp-content/uploads/2020/05/sinema-1002.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Sinema 1002 1080p
 https://goldvod.org/tv/vavoo?id=42690420442a797225e077
 #EXTINF:-1 tvg-name="Sinema Komedi 1080p" tvg-id="61a30c93-21d7-4663-8c6b-9340a4ac9075" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/4145ea10-96ad-400d-8870-f22a075f4add.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Sinema Komedi 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/sinemakomedi_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xMi8yMDI1IDU6MTA6NDAgUE0maGFzaF92YWx1ZT0rRWJsTzd3SEt2ekQ4ck93KzlqS2d3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC42
+https://ottcdn.kablowebtv.net/live_turksat_sub3/sinemakomedi_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Sinema Komedi 2 1080p" tvg-id="" tvg-logo="https://www.turksatkablonet.com/upload/medya/webp/p90/sinema-komedi-2_1.webp" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Sinema Komedi 2 1080p
 https://goldvod.org/tv/vavoo?id=4407749494f84856f03db
 #EXTINF:-1 tvg-name="FX 1080p" tvg-id="740a67bb-9117-4f18-851a-a532509d846c" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/01053a55-0936-405c-8017-d33ef351706f.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",FX 1080p
 https://saran-live.ercdn.net/fx/index.m3u8
 #EXTINF:-1 tvg-name="Epic Drama 1080p" tvg-id="ebfba78a-6731-40b3-b752-75795280ed58" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/df8891dd-4c22-41f7-85b0-d516ab62b473.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Epic Drama 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/epicdramahd_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xMi8yMDI1IDU6MTA6NDAgUE0maGFzaF92YWx1ZT0rRWJsTzd3SEt2ekQ4ck93KzlqS2d3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC42
+https://ottcdn.kablowebtv.net/live_turksat_sub3/epicdramahd_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Film Screen 1080p" tvg-id="c5bca4bc-2576-4e9a-a583-db7fe02d117a" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/7d58e86c-d38e-4ef5-8ee0-fda0a7e65914.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Film Screen 1080p
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
 #EXTINF:-1 tvg-name="beIN MOVIES HD ACTION 1080p" tvg-id="76" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e2/BeIN_MOVIES_Action-HD.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",beIN MOVIES HD ACTION 1080p
@@ -673,7 +675,7 @@ https://live-cdn-65984.varplaycdn.cfd/dizitv/index.m3u8
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="İSVİÇRE TV 720p" tvg-id="" tvg-logo="https://i.hizliresim.com/qg54j1v.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",İSVİÇRE TV 720p
 https://i41.ozelip.com:3269/hybrid/play.m3u8
-#EXTINF:-1 tvg-name="Cine1 TV 720p" tvg-id="" tvg-logo="https://cine1.com.tr/img/cine1loogo.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Cine1 TV 720p
+#EXTINF:-1 tvg-name="Cine1 TV 720p" tvg-id="" tvg-logo="https://i.hizliresim.com/axfz6uh.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",Cine1 TV 720p
 https://live.artidijitalmedya.com/artidijital_cine1/cine1/chunks.m3u8
 #EXTINF:-1 tvg-name="CINE 5 720p" tvg-id="" tvg-logo="https://www.lyngsat.com/logo/tv/cc/cine-5-tv-tr.png" group-title="🇹🇷🎥🎦🎬 TR DİZİ & SİNEMA KANALLARI 🇹🇷🎥🎦🎬",CINE 5 720p
 https://cdn-cine5.yayin.com.tr/cine5/cine5/playlist.m3u8
@@ -712,23 +714,23 @@ https://goldvod.org/tv/vavoo?id=9503946561e741aaf1f5f
 #EXTINF:-1 tvg-name="beIN İZ 1080p" tvg-id="beIN İZ 1080p.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Bein_iz.png/640px-Bein_iz.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",beIN İZ 1080p
 http://gails.me:80/afrim.shefii/spXkFYJPJA1eXEbmwP5KDMbwp19qWRSdh/111312
 #EXTINF:-1 tvg-name="Tarih TV 1080p" tvg-id="aa2286ac-92cc-4c92-91e0-5e21e5a7f500" tvg-logo="https://i.imgur.com/HbIGZUt.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",Tarih TV 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/tarihtv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/tarihtv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="History Channel 1080p" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/1200px-History_%282021%29.svg.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",History Channel 1080p
 http://sarehdtv.xyz:8080/mhmt5570/mhmt00/12822
 #EXTINF:-1 tvg-name="Viasat History 1080p" tvg-id="b99769a2-bbb5-4d20-9a47-54492d036226" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/c9bbb2de-204b-48f6-a62f-94fa4252a6b0.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",Viasat History 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/viasathistory_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/viasathistory_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Viasat Explore 1080p" tvg-id="073996f5-b7f3-4026-97cd-8204409f8678" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/d39dd182-c195-4025-976d-10af0b08335e.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",Viasat Explore 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/viasatexplore_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/viasatexplore_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Discovery Channel 1080p" tvg-id="879f09aa-1a91-49fa-88fc-a721e31132c1" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/aaac1290-6d58-4036-b106-a7026a4c1bfc.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",Discovery Channel 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/discoverychannel_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/discoverychannel_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="ID 1080p" tvg-id="01e9e7c1-516b-4900-82e1-2abdd7d17d8d" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/539be808-86e7-4ed2-aa0b-130dbc1ac450.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",ID 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/id_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/id_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="DOCU SCREEN 1080p [Türkçe Altyazılı]" tvg-id="4974c727-20d4-464c-8db0-85107d67979e" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/7194b74e-4b67-4ec6-83ef-09af3669a515.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",DOCU SCREEN 1080p [Türkçe Altyazılı]
-https://ottcdn.kablowebtv.net/live_turksat_sub3/docuscreen_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/docuscreen_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Love Nature 1080p" tvg-id="604c1ee5-f634-4b2c-8f11-932e0c9983f8" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/1/1d/Love_Nature_TV.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",Love Nature 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/lovenaturehd_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/lovenaturehd_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Da Vinci 1080p" tvg-id="0456dff8-e6ee-4871-b032-f9e74d168ca5" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/f2ed966d-693e-40b4-a737-740817d4eb2f.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",Da Vinci 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/davinci_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/davinci_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="BBC EARTH 1080p" tvg-id="2228496856" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/BBC_Earth_2023.svg/960px-BBC_Earth_2023.svg.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",BBC EARTH 1080p
 https://goldvod.org/tv/vavoo?id=2618455562b77b2a0d88a2
 #EXTINF:-1 tvg-name="SPECIAL BOX BELGESEL 1080p" tvg-id="" tvg-logo="https://i.hizliresim.com/kulns3g.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",SPECIAL BOX BELGESEL 1080p
@@ -742,11 +744,11 @@ https://koprulu4.global.ssl.fastly.net/ythls/?kanal_id=UCIHMK8qtjB_GNuXmeex6i8g.
 #EXTINF:-1 tvg-name="CGTN Documentary TV 720p [Türkçe Altyazılı]" tvg-id="CGTNDocumentary.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/CGTN_Documentary_logo.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",CGTN Documentary TV 720p [Türkçe Altyazılı]
 https://mn-nl.mncdn.com/dogusdyg_drone/cgtn/playlist.m3u8
 #EXTINF:-1 tvg-name="TLC 1080p" tvg-id="f762dcbb-d929-4202-b84f-d97ea3d3522a" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/0de9fa25-120c-4b52-b460-e078531f6988.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",TLC 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/tlc_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/tlc_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="TLC 720p" tvg-id="f762dcbb-d929-4202-b84f-d97ea3d3522a" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/0de9fa25-120c-4b52-b460-e078531f6988.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",TLC 720p
 https://dogus-live.daioncdn.net/tlc/tlc.m3u8
 #EXTINF:-1 tvg-name="DMAX 1080p" tvg-id="afcb4b49-f74c-4cc1-91ca-fe9640bef0a7" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/6a63a310-1f7d-4d5c-b377-1e497f5b3610.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",DMAX 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/dmax_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/dmax_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="DMAX 720p" tvg-id="afcb4b49-f74c-4cc1-91ca-fe9640bef0a7" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/6a63a310-1f7d-4d5c-b377-1e497f5b3610.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",DMAX 720p
 https://dogus-live.daioncdn.net/dmax/dmax.m3u8
 #EXTINF:-1 tvg-name="Agro TV 720p" tvg-id="AgroTV.tr" tvg-logo="http://assets.tvcdn.net/dbbbce1c-9d67-4d5a-9616-fc2458305329.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",Agro TV 720p
@@ -782,9 +784,9 @@ https://yayin30.haber100.com/live/womanlifetv/playlist.m3u8
 #EXTINF:-1 tvg-name="Woman Tv 1080p" tvg-id="Woman Tv 1080p.tr" tvg-logo="https://womantvcomtr.teimg.com/womantv-com-tr/uploads/2024/07/layer-2.png" group-title="🇹🇷🦁🌲👩🖊️ TR BELGESEL & YAŞAM & EĞİTİM KANALLARI 🇹🇷🦁🌲👩🖊️",Woman Tv 1080p
 https://s01.webcaster.cloud/wmtv/live_1080p.m3u8
 #EXTINF:-1 tvg-name="TRT MÜZİK 1080p" tvg-id="c9e5fdd4-c90e-4b82-a3ea-7b6642ef4768" tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-muzik-televizyon-kanali.4fe1e86.png" group-title="🇹🇷🎵🎸🎻🎹 TR MÜZİK KANALLARI 🇹🇷🎵🎸🎻🎹",TRT MÜZİK 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/trtmuzik_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/trtmuzik_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="TRT Çocuk 1080p" tvg-id="d2a54f6c-c226-4ea9-85e2-8ebc5c5eb44d" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/3261c5eb-0e08-4c96-b8fc-58211e3da29c.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",TRT Çocuk 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/trtcocuk_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/trtcocuk_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="TRT Çocuk 720p" tvg-id="d2a54f6c-c226-4ea9-85e2-8ebc5c5eb44d" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/3261c5eb-0e08-4c96-b8fc-58211e3da29c.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",TRT Çocuk 720p
 https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-name="Çocuk Smart 1080p" tvg-id="SMART_COCUK_7_" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/COCUKSMART.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",Çocuk Smart 1080p
@@ -792,25 +794,25 @@ https://goldvod.org/tv/vavoo?id=1884291733e32c3cd7e9a5
 #EXTINF:-1 tvg-name="Disney Jr 1080p" tvg-id="75281c49-bd49-401a-b93f-319ad30c093e" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",Disney Jr 1080p
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
 #EXTINF:-1 tvg-name="Spacetoon 1080p" tvg-id="649bf91d-8503-4de0-9f9e-253b3b6fd2ee" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/1e92ccd2-d2f4-48e5-a886-164389511271.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",Spacetoon 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/spacetoon_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/spacetoon_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Baby TV 1080p" tvg-id="6347e31b-aa14-437a-8902-5e8e2f57e6d1" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/2442b7b7-04da-41c1-a7ca-03466853040e.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",Baby TV 1080p
 https://saran-live.ercdn.net/babytv/index.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network 720p" tvg-id="50f5f2ba-4f17-415a-8c23-1659197c9034" tvg-logo="https://i.ibb.co/X5yPXkD/cartoon-network.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",Cartoon Network 720p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/cartoonnetwork_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/cartoonnetwork_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Minika Çocuk 720p" tvg-id="ffc2f4f8-3a39-4dd9-b5c7-3bd54a809b67" tvg-logo="https://i.ibb.co/S794c6W/minika-cocuk.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",Minika Çocuk 720p
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_720p.m3u8
 #EXTINF:-1 tvg-name="Minika Go 720p" tvg-id="c9cb24f9-62ab-4084-bd0e-44165640fb22" tvg-logo="https://i.ibb.co/2ZwxWr0/minika-go.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",Minika Go 720p
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8
 #EXTINF:-1 tvg-name="Moonbug 1080p" tvg-id="5ca5c3ad-c6d6-4617-aa74-8ebf6ac80e97" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/3b9d40e7-327e-4d51-977b-e46286eda12f.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",Moonbug 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/moonbugkids_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/moonbugkids_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="TRT Diyanet Çocuk 1080p" tvg-id="578155c5-e698-4a8a-b916-ed65fb977c78" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/7e733bf8-6c0e-4d6e-b18a-5864e571894b.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",TRT Diyanet Çocuk 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/trtdiyanetcocuk_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/trtdiyanetcocuk_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="TRT Diyanet Çocuk 720p" tvg-id="578155c5-e698-4a8a-b916-ed65fb977c78" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/7e733bf8-6c0e-4d6e-b18a-5864e571894b.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",TRT Diyanet Çocuk 720p
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-name="Cartoonito 1080p" tvg-id="" tvg-logo="https://gbzeottvsc09.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/64/0922254149885eb8f42a_op_0_XL.webp" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",Cartoonito 1080p
 http://driptvs.com:2095/live/King200conxx/355sgdhh/142637.ts
 #EXTINF:-1 tvg-name="Azoomee 1080p" tvg-id="57f882d4-f9f1-4b8b-b917-be0f77b06bc9" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/1cc6ebf5-4e01-407d-8a88-94dcdf2d5ddd.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",Azoomee 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/azoomee_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/azoomee_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="KELOĞLAN TV 1 1080p" tvg-id="" tvg-logo="https://i.hizliresim.com/mt1z0ce.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",KELOĞLAN TV 1 1080p
 https://live-cdn-65984.varplaycdn.cfd/keloglantv/index.m3u8
 #EXTINF:-1 tvg-name="KELOĞLAN TV 2 1080p" tvg-id="" tvg-logo="https://i.hizliresim.com/mt1z0ce.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",KELOĞLAN TV 2 1080p
@@ -838,19 +840,19 @@ https://goldvod.org/tv/vavoo?id=383348303ae57cd8450b5
 #EXTINF:-1 tvg-name="TOM & JERRY TV" tvg-id="" tvg-logo="https://i.hizliresim.com/9zzg1ub.jpg" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",TOM & JERRY TV
 https://goldvod.org/tv/vavoo?id=410018565922373c7100a2
 #EXTINF:-1 tvg-name="Duck TV SD" tvg-id="" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/d8107e33-52b1-4ba0-a7d4-bb877d5658c4.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",Duck TV SD
-https://ottcdn.kablowebtv.net/live_turksat_sub3/ducktv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/ducktv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="English Club TV 1080p" tvg-id="" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/31a93dde-3b2e-4be7-b684-43ee9c2a5442.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",English Club TV 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/englishclub_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/englishclub_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="LangLab 1080p" tvg-id="" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/97f5f9c6-70e1-4326-a046-43d6fdd0d81c.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",LangLab 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/langlab_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/langlab_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="LingoToons 1080p" tvg-id="" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/a29ccf28-73b8-48ef-a055-ddb1820c9d57.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",LingoToons 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/lingotoons_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/lingotoons_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="TinyTeen 1080p" tvg-id="" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/1b0a8967-61ef-4066-a422-2e4eccd18ec5.png" group-title="🇹🇷👶🍼 TR ÇOCUK KANALLARI 🇹🇷👶🍼",TinyTeen 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/tinyteen_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/tinyteen_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="TRT MÜZİK 720p" tvg-id="c9e5fdd4-c90e-4b82-a3ea-7b6642ef4768" tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-muzik-televizyon-kanali.4fe1e86.png" group-title="🇹🇷🎵🎸🎻🎹 TR MÜZİK KANALLARI 🇹🇷🎵🎸🎻🎹",TRT MÜZİK 720p
 https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-name="Dream Türk 1080p" tvg-id="0ab0f933-cd79-436b-866c-5320e92da037" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/63d6800d-1ecb-40b6-bc2b-01a225f0d3ec.png" group-title="🇹🇷🎵🎸🎻🎹 TR MÜZİK KANALLARI 🇹🇷🎵🎸🎻🎹",Dream Türk 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/dreamturk_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/dreamturk_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Dream Türk 720p" tvg-id="0ab0f933-cd79-436b-866c-5320e92da037" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/63d6800d-1ecb-40b6-bc2b-01a225f0d3ec.png" group-title="🇹🇷🎵🎸🎻🎹 TR MÜZİK KANALLARI 🇹🇷🎵🎸🎻🎹",Dream Türk 720p
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/track_4_1250/playlist.m3u8?&live=true&app=com.dreamturk&st=FeFtwHpZ1J2dAc0rcgOfiA&e=1749915932
 #EXTINF:-1 tvg-name="KRAL POP TV 720p" tvg-id="" tvg-logo="https://i.hizliresim.com/dfpvmuw.png" group-title="🇹🇷🎵🎸🎻🎹 TR MÜZİK KANALLARI 🇹🇷🎵🎸🎻🎹",KRAL POP TV 720p
@@ -1038,7 +1040,7 @@ https://d35j504z0x2vu2.cloudfront.net/v1/manifest/0bc8e8376bd8417a1b6761138aa41c
 #EXTINF:-1 tvg-name="NOMAD SLOW TV 1080p" tvg-id="" tvg-logo="https://static.wixstatic.com/media/9719ca_80a36ba7c45348c091bf27e80f265a53~mv2.png/v1/crop/x_125,y_0,w_1539,h_1190/fill/w_159,h_121,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%2520NOMADslow_edited.png" group-title="🔥⚡🏝️🎧 ELojim Relax TV 🔥⚡🏝️🎧",NOMAD SLOW TV 1080p
 https://d3s7x6kmqcnb6b.cloudfront.net/hls/QERP6PY/F909F2C9DA95/m.m3u8
 #EXTINF:-1 tvg-name="AZ TV 1080p" tvg-id="b452d7b5-a3be-42e2-a398-d5d531ca5e1e" tvg-logo="https://admin.aztv.az/userfiles/files/a.png" group-title="🇦🇿 AZERBAYCAN KANALLARI 🇦🇿",AZ TV 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/aztv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjEgUE0maGFzaF92YWx1ZT1GTkExUnhGSjdGVXFpNzBoUUZqblh3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/aztv_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="AZ TV 1080p [YEDEK]" tvg-id="b452d7b5-a3be-42e2-a398-d5d531ca5e1e" tvg-logo="https://admin.aztv.az/userfiles/files/a.png" group-title="🇦🇿 AZERBAYCAN KANALLARI 🇦🇿",AZ TV 1080p [YEDEK]
 http://str.yodacdn.net/aztv/index.m3u8
 #EXTINF:-1 tvg-name="AZ TV 720p" tvg-id="AZ TV 720p.tr" tvg-logo="https://admin.aztv.az/userfiles/files/a.png" group-title="🇦🇿 AZERBAYCAN KANALLARI 🇦🇿",AZ TV 720p
@@ -1140,7 +1142,7 @@ https://newidco-newkid-1-eu.xiaomi.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Kpop TV Play 720p" tvg-id="" tvg-logo="https://i.imgur.com/Tf0vweF.png" group-title="🎵🎸🎻🎹 YABANCI MÜZİK KANALLARI 🎵🎸🎻🎹",Kpop TV Play 720p
 https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
 #EXTINF:-1 tvg-name="Mezzo 1080p" tvg-id="4bf58707-e440-4234-8d80-cdfdc5fa8465" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/ec93858b-ea91-4e9d-b510-bc3187e5ade9.png" group-title="🎵🎸🎻🎹 YABANCI MÜZİK KANALLARI 🎵🎸🎻🎹",Mezzo 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/mezzohd_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/mezzohd_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
 #EXTINF:-1 tvg-name="Mezzo 1080p [YEDEK]" tvg-id="4bf58707-e440-4234-8d80-cdfdc5fa8465" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/ec93858b-ea91-4e9d-b510-bc3187e5ade9.png" group-title="🎵🎸🎻🎹 YABANCI MÜZİK KANALLARI 🎵🎸🎻🎹",Mezzo 1080p [YEDEK]
 http://77.235.1.19:8000/play/a02x/index.m3u8
 #EXTINF:-1 tvg-name="Mezzo Live 1080p" tvg-id="" tvg-logo="https://i.hizliresim.com/nvfpfb3.png" group-title="🎵🎸🎻🎹 YABANCI MÜZİK KANALLARI 🎵🎸🎻🎹",Mezzo Live 1080p
@@ -2014,4 +2016,4 @@ https://hls10.playmix.uno/hls/bleeding-2024-altyazimp4-k9IfZYVH6bk.mp4/master.tx
 #EXTINF:-1 tvg-name="Sovereign [2025]" tvg-id="" tvg-logo="https://filmmakinesi.de/uploads/postlar/afis/sovereign-2025.jpg-thumb-detay.webp" group-title="💣️⚡🔥 TR ALTYAZILI FİLMLER 💣️⚡🔥",Sovereign [2025]
 https://hls12.playmix.uno/hls/sovereign-2025-altyazimp4-AP2WJjXYPxK.mp4/master.txt
 #EXTINF:-1 tvg-name="EUROSPORT 2 1080p" tvg-id="f9f3488e-105d-42ad-b5f5-a0cb3f082971" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/a4cbdd15-1509-408f-a108-65b8f88f2066.png" group-title="🇹🇷⚽🏀🏐🥎 TR SPOR KANALLARI 🇹🇷⚽🏀🏐🥎",EUROSPORT 2 1080p
-https://ottcdn.kablowebtv.net/live_turksat_sub3/eurosport2hd_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI1IDU6MzU6MjIgUE0maGFzaF92YWx1ZT1TWTE0THlUeDduaC9RRDJXTVY4WDl3PT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
+https://ottcdn.kablowebtv.net/live_turksat_sub3/eurosport2hd_stream/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNi8yMDI1IDM6MDM6NDQgUE0maGFzaF92YWx1ZT1XZDRZbW5Yall5eC9YalFnRUhiZGpBPT0mdmFsaWRtaW51dGVzPTI4ODAmaWQ9MDkzZDcyMGEtNTAyYy00MWVkLWE4MGYtMmI4MTY5ODRmYjk1LDg5NzQxZmVjLTFkMzMtNGMwMC1hZmNkLTNmZGFmZTBiNmEyZCwxNTJiZDUzOS02MjIwLTQ0MjctYTkxNS1iZjRiZDA2OGQ3ZTgsYTY5OWI4M2YtODI2Yi00ZDk5LTkzNjEtYzhhMzEzMjE4ZDQ2LDAsOjpmZmZmOjEwLjAuMC4yMDY=
